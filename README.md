@@ -181,8 +181,8 @@ This project is licensed under the MIT License.
 
 Mohamed Yasar Arafat
 
-LinkedIn 
-GitHub
+[LinkedIn](https://www.linkedin.com/feed/update/urn:li:ugcPost:7449128922237079552/) 
+[GitHub](https://github.com/MohamedYasarArafat/DaytoDay-Expense)
 <div align="center">
 
 
