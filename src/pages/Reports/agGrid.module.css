@@ -1,0 +1,33 @@
+/* Header */
+:global(.ag-header) {
+  background-color: #151a28 !important;
+  border: 1px solid #2d3748 !important;
+  border-radius: 1rem;
+  /* height: 2.5rem !important; */
+  font-size: 12px;
+  /* border-bottom: 4px solid transparent; */
+  /* padding-top: 0.5rem; */
+  /* border-bottom: 2px solid #ffffff; */
+  border: none;
+}
+:global(.ag-header):hover {
+  background-color: transparent;
+}
+:global(.ag-root-wrapper) {
+  border: none !important;
+  border-radius: 1rem;
+  background-color: transparent !important;
+}
+/* Rows */
+:global(.ag-row) {
+  background-color: #151a28;
+  /* color: #bcb0c6; */
+  border-bottom: 1px solid #2e3440;
+  font-size: 12px !important;
+  /* border-radius: 1rem; */
+}
+:global(.ag-row:hover) {
+  background-color: #2e3440 !important;
+  color: #f0fdf4 !important;
+  /* border-radius: 1rem; */
+}
